@@ -1,0 +1,6 @@
+[
+  { "id": "order-001", "amount": 120, "status": "paid" },
+  { "id": "order-002", "amount": 80, "status": "pending" },
+  { "id": "order-003", "amount": 50, "status": "paid" },
+  { "id": "order-004", "amount": 20, "status": "cancelled" }
+]

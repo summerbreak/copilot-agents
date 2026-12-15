@@ -1,0 +1,8 @@
+2026-01-01T10:00:00Z INFO Service started
+2026-01-01T10:00:01Z INFO Request accepted
+2026-01-01T10:00:02Z WARN Queue is nearing capacity
+2026-01-01T10:00:03Z ERROR Demo upstream timed out
+2026-01-01T10:00:04Z INFO Retry scheduled
+2026-01-01T10:00:05Z WARN Retry budget is low
+2026-01-01T10:00:06Z ERROR Demo retry failed
+unstructured demo message
